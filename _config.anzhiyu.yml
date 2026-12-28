@@ -60,6 +60,8 @@ mathjax:
   enable: true
 katex:
   hide_scrollbar: false
+# 主头像
+# 举个栗子 https://t.alcy.cc/
 avatar:
   enable: true
   img: https://t.alcy.cc/tx
@@ -72,6 +74,7 @@ post_copyright:
   location: 东莞
 reward:
   enable: false
+# 评论区设置
 comments:
   use:
     - Giscus
@@ -134,8 +137,7 @@ display_mode: dark
 subtitle:
   enable: true
 preloader:
-  avatar: https://telegraph.ttwwjj.ddns-ip.net/file/AgACAgUAAyEGAAShY8_eAANpaNOn9E-zj6iXuzVBml_t8Z5DqeIAAqnJMRtDfqBWdkQ5oBJKkXkBAAMCAAN4AAM2BA.png
-aside:
+  avatar: https://www.loliapi.com/acg/pp
   card_author:
     description: 深度学习中
   card_categories:
