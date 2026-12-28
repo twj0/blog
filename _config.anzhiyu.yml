@@ -190,7 +190,7 @@ home_top:
   banner:
     tips: Github
     title: twj0
-    image: https://t.alcy.cc/acg
+    # image: https://t.alcy.cc/acg
     link: https://www.github.com/twj0
 bubble:
   enable: true
