@@ -8,7 +8,7 @@ tags:
   - 容器化
 categories:
   - Tech
-cover: https://telegraph.ttwwjj.ddns-ip.net/file/AgACAgUAAyEGAAShY8_eAAOWaQTKW6oOPZyS8hk67Oy87f_21LkAAl8LaxuCgShU3HW8o9G38JoBAAMCAAN5AAM2BA.png
+cover: https://raw.githubusercontent.com/docker/compose/main/logo.png
 description: 以 gemini-balance 项目为例，手把手带你走过从零开始部署、更新、解决问题，甚至"删库跑路"的 Docker 实战全过程
 ---
 

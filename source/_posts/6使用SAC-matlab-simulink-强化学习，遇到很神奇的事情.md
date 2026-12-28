@@ -7,7 +7,7 @@ tags:
   - simulink
 categories: 
   - Daily
-cover: https://telegraph.ttwwjj.ddns-ip.net/file/AgACAgUAAyEGAAShY8_eAAN9aPjlQ31OG_thFAf2xadW4InSAewAAr0LaxtmKMhX_OMnpX1Tk1QBAAMCAAN3AAM2BA.png
+cover: https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png
 
 ---
 

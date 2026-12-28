@@ -10,7 +10,7 @@ tags:
   - AutoGLM
 categories:
   - Tech
-cover: https://ghfast.top/https://raw.githubusercontent.com/zai-org/Open-AutoGLM/refs/heads/main/resources/logo.svg
+cover: https://raw.githubusercontent.com/zai-org/Open-AutoGLM/main/resources/logo.svg
 description: 本文详细介绍如何在Android手机上通过Termux部署AutoGLM智能体，实现手机自动化操作，让您的手机拥有强大的AI助手能力。
 
 ---

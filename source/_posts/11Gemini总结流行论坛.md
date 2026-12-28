@@ -10,7 +10,7 @@ tags:
 categories:
   - Share
 
-cover: https://telegraph.ttwwjj.ddns-ip.net/file/AgACAgUAAyEGAAShY8_eAAOUaQIJsde8s61dVfP18Efdw8t3-XYAAk8LaxtcBRFUzfXVu02FWP8BAAMCAAN5AAM2BA.png
+cover: https://upload.wikimedia.org/wikipedia/commons/8/8a/Google_Gemini_logo.svg
 description: Gemini总结全球技术论坛全景指南，深度解析主流开发者社区生态，为技术学习者提供专业社区资源推荐。
 
 ---

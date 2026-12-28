@@ -7,7 +7,7 @@ tags:
   - giscus
 categories:
   - Tech
-cover: https://telegraph.ttwwjj.ddns-ip.net/file/AgACAgUAAyEGAAShY8_eAAOTaPzXb4U3Uqbs2EVo4DXZlOyhhPUAApoMaxtaGelX1PM3qxd1sQIBAAMCAAN3AAM2BA.png
+cover: https://raw.githubusercontent.com/giscus/giscus/main/public/giscus.svg
 description: giscus评论区使用方法
 
 ---

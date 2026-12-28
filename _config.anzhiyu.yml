@@ -81,6 +81,7 @@ avatar:
   img: https://telegraph.ttwwjj.ddns-ip.net/file/BQACAgUAAyEGAAShY8_eAAN3aONPqhmO2VWLcPQvAAFSzSLekjLQAAJXGwACmC0hV_QgN1uJA2-cNgQ.ico
 cover:
   position: right
+  default_cover: https://bestdori.ttwj.de5.net/
 mainTone:
   mode: both
 post_copyright:

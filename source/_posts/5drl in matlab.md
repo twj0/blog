@@ -8,7 +8,7 @@ tags:
     - microgrid
 categories:
     - Topic
-cover: https://ww2.mathworks.cn/help/examples/rl/win64/TrainDQNAgentForLKAUsingParallelComputingExample_03.png
+cover: https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png
 discrpetion: 为什么在学校和在家里跑出来的图形不一样呢？
 
 ---

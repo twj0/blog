@@ -13,7 +13,7 @@ tags:
   - 翻墙协议
 categories:
   - Tech
-cover: https://nournews.ir/media/Photo/25/11/25111101005931_Org.jpg
+cover: https://bestdori.ttwj.de5.net/
 description: 你以为只有中国有墙？不。这个星球上，至少有十几个国家在建造、加固、或正在学习建造自己的"数字长城"。本章将带你环游全球，从俄罗斯的TSPU到伊朗的"国家信息网络"，从朝鲜的"光明网"到缅甸的断网抗争，揭示全球互联网审查的全貌与反审查工具的生态。
 author: GLM4.6
 ---
