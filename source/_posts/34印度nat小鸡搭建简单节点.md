@@ -12,7 +12,7 @@ tags:
   - 网络工程
 categories:
   - Tech
-cover: https://www.instantserverhosting.com/wp-content/uploads/2020/10/What-Are-The-Various-Features-Of-India-VPS-Server-and-its-work.jpg
+cover: https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800
 description: 手中有一台配置有限的印度NAT VPS，内存仅512M却拥有10个公网端口映射？本文将教你如何在Alpine Linux系统上搭建一套包含Hysteria2、TUIC、VLESS Reality(x2)的四合一"贪心"方案，将机器性能榨干到极致。
 author: GLM5.0
 ---

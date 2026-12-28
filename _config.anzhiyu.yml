@@ -26,11 +26,11 @@ nav:
         - name: nodeseek
           link: https://nodeseek.com/
           icon: https://www.nodeseek.com/static/image/favicon/android-chrome-192x192.png
-    - title: 项目
-      item:
-        - name: telegraph图床
-          link: https://telegraph.ttwwjj.ddns-ip.net/
-          icon: https://raw.githubusercontent.com/cf-pages/Telegraph-Image/refs/heads/main/favicon.ico
+    # - title: 项目
+    #   item:
+    #     - name: telegraph图床
+    #       link: https://telegraph.ttwwjj.ddns-ip.net/
+    #       icon: https://raw.githubusercontent.com/cf-pages/Telegraph-Image/refs/heads/main/favicon.ico
     - title: 导航站
       item:
         - name: twj0/nav
@@ -55,22 +55,6 @@ author_status:
   enable: true
   statusImg: https://telegraph.ttwwjj.ddns-ip.net/file/AgACAgUAAyEGAAShY8_eAANmaNOi_2x-eDKrAS7FBpJJ1iJ7DBYAAp7JMRtDfqBWB8P0kaJcgUEBAAMCAAN4AAM2BA.png
   skills:
-    - TGW Group
-    - 可以点击
-    - 没骗你吧
-    - 再点击试试呢
-    - 听说有彩蛋 🎉
-    - 彩蛋留给有耐心的人
-    - 最后一次点击了
-    - 真的没有了
-    - 恭喜你，你已触发彩蛋
-    - 我就是彩蛋 🤣
-    - 怎么还在点
-    - 那就
-    - T ~
-    - G ~
-    - W ~
-    - Group 👐 ~~~
     - 恭喜你，你已触发彩蛋 🎉
 mathjax:
   enable: true
@@ -78,7 +62,7 @@ katex:
   hide_scrollbar: false
 avatar:
   enable: true
-  img: https://telegraph.ttwwjj.ddns-ip.net/file/BQACAgUAAyEGAAShY8_eAAN3aONPqhmO2VWLcPQvAAFSzSLekjLQAAJXGwACmC0hV_QgN1uJA2-cNgQ.ico
+  img: https://t.alcy.cc/tx
 cover:
   position: right
   default_cover: https://bestdori.ttwj.de5.net/
@@ -153,7 +137,7 @@ preloader:
   avatar: https://telegraph.ttwwjj.ddns-ip.net/file/AgACAgUAAyEGAAShY8_eAANpaNOn9E-zj6iXuzVBml_t8Z5DqeIAAqnJMRtDfqBWdkQ5oBJKkXkBAAMCAAN4AAM2BA.png
 aside:
   card_author:
-    description: 寄蜉蝣于天地，渺沧海之一粟。光阴不负赶路人，待到回首向来时，笑谈浮生若梦，无悔鲜衣怒马
+    description: 深度学习中
   card_categories:
     enable: true
 busuanzi:
@@ -199,8 +183,8 @@ home_top:
 bubble:
   enable: true
 diytitle:
-  leaveTitle: 行子匆匆，風流總被吹散
-  backTitle: 別來無恙，蓬門隨時待君
+  leaveTitle: see you next time
+  backTitle: welcome back
 nav_music:
   id: 14396439758
   all_playlist: https://music.163.com/#/playlist?id=14396439758
