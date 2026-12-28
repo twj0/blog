@@ -53,7 +53,11 @@ social:
   Github: https://github.com/twj0 || anzhiyu-icon-github
 author_status:
   enable: true
-  statusImg: https://telegraph.ttwwjj.ddns-ip.net/file/AgACAgUAAyEGAAShY8_eAANmaNOi_2x-eDKrAS7FBpJJ1iJ7DBYAAp7JMRtDfqBWB8P0kaJcgUEBAAMCAAN4AAM2BA.png
+  # 状态图片
+  # 赫萝随机图片 API（含原神/动漫头像分类）（赫萝随机图片 API）
+  # 支持通过 type=profile 筛选头像比例，并且可以搭配 name=genshin 或 name=anime 指定主题
+  # https://api.horosama.com/
+  statusImg: https://api.horosama.com/random.php?type=profile&resolution=small
   skills:
     - 恭喜你，你已触发彩蛋 🎉
 mathjax:
@@ -136,6 +140,10 @@ ClickShowText:
 display_mode: dark
 subtitle:
   enable: true
+# 刷新加载时的头像
+# LoliAPI 随机二次元头像
+# 在基础接口后加上 /touxiang/（即 https://loliapi.com），专门输出适配头像比例的二次元图片，支持 ?type=json 返回直链。
+# https://docs.loliapi.com/
 preloader:
   avatar: https://www.loliapi.com/acg/pp
   card_author:
