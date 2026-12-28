@@ -114,9 +114,11 @@ hexo.extend.helper.register("md5", function (path) {
 });
 
 hexo.extend.helper.register('injectHtml', function (data) {
-  if (!data) return ''
-  return data.join('')
-})
+  if (!data) return '';
+  return data.map((html) => html.replace(/\b(src|href)=(["'])(\/(?!\/)[^"']+)\2/g,
+    (match, attribute, quote, url) => `${attribute}=${quote}${this.url_for(url)}${quote}`
+  )).join('');
+});
 
 hexo.extend.helper.register("findArchivesTitle", function (page, menu, date) {
   if (page.year) {
