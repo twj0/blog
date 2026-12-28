@@ -209,6 +209,7 @@ dynamicEffect:
   pageCommentsRollZoom: true
 inject:
   head:
+    - <meta name="robots" content="noindex, nofollow">
     - <link rel="stylesheet" href="/css/custom.css?v=20251024">
   bottom:
     - <script src="/js/anzhiyu_wallpaper.js?v=20251215"></script>

@@ -66,6 +66,14 @@ Cloudflare Pages：连接此仓库，将构建命令设为 **`npm run build:clou
 
 文章同步工作流保留原有两个目标仓库。它使用仓库 Secret `SYNC_SSH_PRIVATE_KEY`；目标和分支在 `.github/workflows/sync-posts.yml` 中维护。
 
+## 搜索引擎收录
+
+所有博客页面通过 `_config.anzhiyu.yml` 的 `inject.head` 添加 `<meta name="robots" content="noindex, nofollow">`。首页、文章、标签和归档页均应用此规则，构建检查会验证每个 HTML 页面的设置。
+
+`source/robots.txt` 允许抓取，让搜索引擎能够读取 `noindex`。不要同时用 `Disallow: /` 阻止爬虫读取页面；禁止抓取本身不能保证 URL 不出现在搜索结果中。GitHub Pages 的 `/blog/robots.txt` 也不能代替域名根目录的 `/robots.txt`。
+
+此设置不影响 GitHub 仓库的搜索展示。它只请求遵守规则的搜索引擎不收录博客，不能限制公开访问。已经收录的 URL 需要等待重新抓取；希望加快处理时，可在 Google Search Console 或 Bing Webmaster Tools 中申请移除博客 URL。若需要限制谁能阅读，应另行配置访问控制，例如 Cloudflare Access。
+
 ## 主题维护
 
 主题包含壁纸配置输出、资源路径处理等本地定制，依赖由根目录统一安装，无需再到主题目录执行 `npm install`。更新主题时先比较上游差异，保留定制并运行 `npm run test-build`。

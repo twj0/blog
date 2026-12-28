@@ -23,6 +23,10 @@ try {
     assert.match(html, /^<!DOCTYPE html>/i, `Invalid DOCTYPE: ${file}`);
     assert.match(html, /<html[\s>]/i, `Missing HTML element: ${file}`);
     assert.equal((html.match(/<!DOCTYPE html>/gi) || []).length, 1, `Duplicate DOCTYPE: ${file}`);
+    const head = /<head\b[^>]*>([\s\S]*?)<\/head>/i.exec(html);
+    assert.ok(head, `Missing HTML head: ${file}`);
+    assert.match(head[1], /<meta\b[^>]*name="robots"[^>]*content="noindex,\s*nofollow"[^>]*>/i,
+      `Missing search indexing restriction: ${file}`);
   }
   const database = JSON.parse(fs.readFileSync('db.json', 'utf8'));
   const posts = database.models.Post;
@@ -44,7 +48,7 @@ try {
   }
   assert.ok(homepage.includes('window.anzhiyuWallpaperConfig ='), 'Missing wallpaper configuration.');
   assert.ok(fs.existsSync(path.join(output, 'archives/index.html')), 'Missing archive page.');
-  console.log(`${config.url}: checked ${posts.length} articles, ${htmlFiles.length} HTML pages, assets and wallpaper configuration.`);
+  console.log(`${config.url}: checked ${posts.length} articles, ${htmlFiles.length} HTML pages, noindex rules, assets and wallpaper configuration.`);
 } catch (error) {
   console.error(error.message);
   process.exitCode = 1;

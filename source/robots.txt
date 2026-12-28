@@ -1,2 +1,3 @@
+# Allow crawlers to read the noindex rule in each HTML page.
 User-agent: *
-Disallow: /
+Allow: /
