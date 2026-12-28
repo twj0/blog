@@ -177,10 +177,12 @@ home_top:
       icon: fas fa-laptop-code
   swiper:
     enable: enable
+  # banner位的图片和文字
+  # tips: 显示在图片上方的文字
   banner:
     tips: Github
     title: twj0
-    image: https://telegraph.ttwwjj.ddns-ip.net/file/AgACAgUAAyEGAAShY8_eAANVaMwTNLJiH8RkF7hqUzpx5NqqDLsAAgjIMRusgWBWoK9lG9B85c0BAAMCAAN5AAM2BA.png
+    image: https://t.alcy.cc/acg
     link: https://www.github.com/twj0
 bubble:
   enable: true
