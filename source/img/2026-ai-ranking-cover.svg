@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="background" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#163047"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#a7f3d0"/></linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#background)"/>
+  <circle cx="1090" cy="30" r="240" fill="#22d3ee" opacity=".06"/>
+  <circle cx="40" cy="660" r="250" fill="#6ee7b7" opacity=".06"/>
+  <g font-family="Arial, sans-serif">
+    <text x="65" y="83" fill="#a5f3fc" font-size="22" letter-spacing="5">GENERATIVE AI</text>
+    <text x="60" y="183" fill="#ffffff" font-size="76" font-weight="700">2026 YEAR-END</text>
+    <text x="65" y="243" fill="#ffffff" font-size="38" font-weight="700">CAPABILITY RANKING</text>
+    <rect x="65" y="277" width="1068" height="3" fill="url(#accent)"/>
+    <text x="65" y="322" fill="#cbd5e1" font-size="23">Q3 + Q4  /  112 releases covered  /  45 comparable scores</text>
+    <g fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".13">
+      <rect x="65" y="369" width="340" height="190" rx="18"/>
+      <rect x="430" y="369" width="340" height="190" rx="18"/>
+      <rect x="795" y="369" width="340" height="190" rx="18"/>
+    </g>
+    <g fill="#a7f3d0" font-size="24"><text x="90" y="411">#1</text><text x="455" y="411">#2</text><text x="820" y="411">#3</text></g>
+    <g fill="#ffffff" font-size="28" font-weight="700"><text x="90" y="458">Claude Opus 5.6</text><text x="455" y="458">Claude Fable 5.2</text><text x="820" y="458">GPT-6.3 Astra</text></g>
+    <g fill="#a5f3fc" font-size="56" font-weight="700"><text x="90" y="533">65</text><text x="455" y="533">62</text><text x="820" y="533">61</text></g>
+    <text x="65" y="609" fill="#cbd5e1" font-size="19">Artificial Analysis Intelligence Index v5.1.1  /  grouped by model release</text>
+    <text x="65" y="644" fill="#94a3b8" font-size="17">Snapshot: 2026-12-28  /  Index points are not IQ scores</text>
+  </g>
+</svg>
